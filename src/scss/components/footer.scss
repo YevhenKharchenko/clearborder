@@ -1,6 +1,5 @@
 .footer {
-  background: #0061a4;
-
+  background: #32445c;
   @include media(desktop) {
   }
 }
@@ -23,82 +22,14 @@
 }
 
 .footer-content-wrapper {
-  display: flex;
-  flex-direction: column;
-  gap: 40px;
-  margin-bottom: 40px;
-
   @include media(desktop) {
-    flex-direction: row;
-    align-items: start;
-    justify-content: space-between;
-  }
-}
-
-.footer-title-wrapper {
-  @include media(desktop) {
-    max-width: max-content;
-  }
-}
-
-.footer-title {
-  font-family: 'Inter', sans-serif;
-  font-weight: 700;
-  font-size: 36px;
-  line-height: 1.2;
-  color: #fff;
-  margin-bottom: 24px;
-
-  @include media(desktop) {
-    font-size: 48px;
-  }
-}
-
-.footer-text {
-  font-family: 'Inter', sans-serif;
-  font-weight: 400;
-  font-size: 16px;
-  line-height: 1.5;
-  color: #fff;
-
-  @include media(desktop) {
-    font-size: 18px;
-  }
-}
-
-.footer-nav-list {
-  display: flex;
-  flex-direction: column;
-
-  @include media(desktop) {
-    max-width: max-content;
-  }
-}
-
-.footer-nav-list-item {
-  @include media(desktop) {
-  }
-}
-
-.footer-nav-list-link {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-family: 'Inter', sans-serif;
-  font-weight: 400;
-  font-size: 16px;
-  line-height: 1.5;
-  color: #fff;
-  max-width: max-content;
-
-  @include media(desktop) {
-    font-size: 18px;
   }
 }
 
 .footer-nav {
+  margin-bottom: 40px;
+
   @include media(desktop) {
-    max-width: max-content;
   }
 }
 
@@ -113,11 +44,11 @@
 }
 
 .footer-link {
-  font-family: 'Inter', sans-serif;
+  font-family: 'Heebo', sans-serif;
   font-weight: 400;
   font-size: 16px;
   line-height: 1.5;
-  color: #fff;
+  color: #edeeec;
   transition: color 0.3s ease-in-out;
 
   @include media(desktop) {
@@ -130,12 +61,12 @@
 }
 
 .footer-bottom-text {
-  font-family: 'Inter', sans-serif;
+  font-family: 'Heebo', sans-serif;
   font-weight: 400;
   font-size: 11px;
   line-height: 1.5;
   text-align: right;
-  color: #fff;
+  color: #edeeec;
 
   @include media(desktop) {
     font-size: 12px;
